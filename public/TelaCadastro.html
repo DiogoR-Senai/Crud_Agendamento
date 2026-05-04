@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="Style.css" />
+    <title>Sistema de Performance - Cadastro</title>
+  </head>
+  <body>
+    <canvas id="canvas-animado"></canvas>
+    <header><h1>Criar Conta</h1></header>
+    <main>
+      <section class="Container-1">
+        <div class="Container-2">
+          <h2>Cadastro</h2>
+          <div class="perfil-selector">
+            <input
+              type="radio"
+              id="cliente"
+              name="perfil"
+              value="cliente"
+              checked
+            />
+            <label for="cliente">Cliente</label>
+
+            <input type="radio" id="admin" name="perfil" value="admin" />
+            <label for="admin">Admin</label>
+          </div>
+          <div class="inputs-group">
+            <input
+              type="text"
+              id="cad-nome"
+              placeholder="Nome Completo"
+              required
+            />
+            <input type="email" id="cad-email" placeholder="E-mail" required />
+            <input
+              type="password"
+              id="senha"
+              placeholder="Senha (mín. 6 caracteres)"
+              required
+            />
+            <input
+              type="password"
+              id="confirma-senha"
+              placeholder="Confirme a Senha"
+              required
+            />
+            <span
+              id="msg-erro"
+              style="color: #ff4d4d; font-size: 0.8rem; display: none"
+              >As senhas não coincidem!</span
+            >
+          </div>
+          <button
+            class="btn-entrar"
+            id="btn-cadastrar"
+            onclick="realizarCadastro()"
+          >
+            Finalizar Cadastro
+          </button>
+          <div class="footer-login">
+            <a href="TelaLogin.html">Já tenho conta</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="Rodapé">
+      <p>© 2026 Diogo Rigon Origotti, Todos os direitos reservados</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

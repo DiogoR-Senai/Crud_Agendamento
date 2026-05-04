@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="Style.css" />
+    <title>Sistema de Performance - Login</title>
+  </head>
+  <body>
+    <canvas id="canvas-animado"></canvas>
+    <header><h1>Sistema de Performance</h1></header>
+    <main>
+      <section class="Container-1">
+        <div class="Container-2">
+          <h2>Bem-vindo</h2>
+          <p>Acesse sua conta</p>
+          <div class="inputs-group">
+            <input
+              type="email"
+              id="login-email"
+              placeholder="E-mail"
+              required
+            />
+            <input
+              type="password"
+              id="login-senha"
+              placeholder="Senha"
+              required
+            />
+          </div>
+          <button class="btn-entrar" onclick="realizarLogin()">Entrar</button>
+          <div class="footer-login">
+            <span>Não tem conta?</span>
+            <a href="TelaCadastro.html">Cadastre-se</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="Rodapé">
+      <p>© 2026 Diogo Rigon Origotti, Todos os direitos reservados</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

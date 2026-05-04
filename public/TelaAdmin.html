@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="Style.css" />
+    <title>Painel Admin</title>
+  </head>
+  <body>
+    <header><h1>Painel Administrativo</h1></header>
+    <main>
+      <div class="Container-2" style="max-width: 600px">
+        <h2>Cadastrar Atleta</h2>
+        <div class="inputs-group">
+          <input type="text" id="nome-atleta" placeholder="Nome do Atleta" />
+          <input type="text" id="turma-atleta" placeholder="Turma" />
+          <input type="file" id="foto-atleta" accept="image/*" />
+        </div>
+        <button class="btn-entrar" onclick="cadastrarAtleta()">
+          Salvar Atleta
+        </button>
+        <hr style="margin: 30px 0; border: 0.5px solid #eee" />
+        <h2>Lançar Tempo</h2>
+        <div class="inputs-group">
+          <select
+            id="select-atleta"
+            style="
+              width: 100%;
+              padding: 12px;
+              margin-bottom: 15px;
+              border-radius: 8px;
+              border: 1px solid #ddd;
+            "
+          ></select>
+          <input
+            type="number"
+            id="tempo-atleta"
+            placeholder="Tempo (segundos)"
+          />
+        </div>
+        <button class="btn-entrar" onclick="lancarTempo()">
+          Registrar Tempo
+        </button>
+      </div>
+    </main>
+    <script src="script.js"></script>
+    <script>
+      window.onload = carregarSelectAtletas;
+    </script>
+  </body>
+</html>
